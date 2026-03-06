@@ -14,7 +14,7 @@
     <!-- FontAwesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <!-- CSS -->
-    <link rel="stylesheet" href="css/style.css?v=4">
+    <link rel="stylesheet" href="css/style.css?v=5">
 </head>
 
 <body>
@@ -41,76 +41,86 @@
 
     <!-- Hero Section -->
     <section class="hero" id="home">
-        <div class="container">
+        <div class="hero-left">
             <div class="hero-content reveal">
                 <span class="hero-tagline">Zertifizierte Maschinensicherheitstechnik</span>
                 <h1>Sicherung von Industriemaschinen & <span>Schutz von Betriebsabläufen</span></h1>
-                <p>Wir analysieren, bewerten und stellen die elektrische Maschinensicherheit nach Arbeitsunfällen wieder her,
-                    um eine reibungslose und schnelle Wiederaufnahme des Betriebs zu gewährleisten.</p>
+                <p>Wir analysieren, bewerten und stellen die elektrische Maschinensicherheit nach Arbeitsunfällen wieder
+                    her, um eine reibungslose und schnelle Wiederaufnahme des Betriebs zu gewährleisten.</p>
                 <div class="hero-buttons">
                     <a href="services.html" class="btn btn-primary">Unsere Leistungen <i
                             class="fa-solid fa-arrow-right"></i></a>
-                    <a href="contact.html" class="btn btn-outline">Notfallinspektion</a>
+                    <a href="contact.html" class="btn btn-outline"
+                        style="color: white; border-color: white;">Notfallinspektion</a>
                 </div>
             </div>
         </div>
-
+        <div class="hero-right reveal">
+            <!-- Background image and gradients handled purely by CSS on .hero-right -->
         </div>
     </section>
 
-    <!-- Hero Features Overlap -->
-    <div class="hero-features container reveal">
-        <div class="features-grid">
-            <div class="feature-card">
-                <div class="feature-icon"><i class="fa-solid fa-triangle-exclamation"></i></div>
-                <div class="feature-content">
-                    <h3>Unfallreaktion</h3>
-                    <p>Schnelle Sicherheitsuntersuchungen nach Arbeitsunfällen und BG-Stilllegungen.</p>
-                </div>
-            </div>
-            <div class="feature-card">
-                <div class="feature-icon"><i class="fa-solid fa-file-contract"></i></div>
-                <div class="feature-content">
-                    <h3>Sicherheitskonzepte</h3>
-                    <p>Umfassende elektrische Sicherheitsstrategien und Wiederherstellung der Compliance.</p>
-                </div>
-            </div>
-            <div class="feature-card">
-                <div class="feature-icon"><i class="fa-solid fa-wrench"></i></div>
-                <div class="feature-content">
-                    <h3>Präventive Prüfungen</h3>
-                    <p>Bewertung bestehender Produktionssysteme, bevor Unfälle überhaupt passieren.</p>
-                </div>
-            </div>
-        </div>
-    </div>
+    <!-- Bento Grid Section (Features & Intro combined) -->
+    <section class="bento-section">
+        <div class="bento-grid container reveal">
 
-    <!-- Introduction Section -->
-    <section class="section intro-section section-gray">
-        <div class="container intro-grid">
-            <div class="intro-text reveal">
-                <h2 class="section-title">Warum Unternehmen auf <span>unsere Expertise</span> vertrauen</h2>
+            <!-- Main Content Area -->
+            <div class="bento-item bento-content-main">
+                <h2>Warum Unternehmen auf <span>unsere Expertise</span> vertrauen</h2>
                 <p>Wenn ein Arbeitsunfall eine Industriemaschine betrifft, untersucht die BG (Berufsgenossenschaft) die
-                    Sicherheitskonformität streng. Ein Maschinenstillstand kann Ihre gesamte Produktionslinie stoppen.</p>
-                <p>Mit einem fundierten Hintergrund in der Elektrotechnik und Spezialwissen in der Maschinensicherheit
-                    greifen wir ein, um diese komplexen, risikoreichen Situationen zu lösen. Wir analysieren elektrische Systeme, erstellen robuste
-                    Sicherheitskonzepte und liefern alle erforderlichen technischen Dokumentationen.</p>
-
-                <ul class="intro-list">
-                    <li><i class="fa-solid fa-check-circle"></i> BG-Compliance-Unterstützung & Beratung</li>
-                    <li><i class="fa-solid fa-check-circle"></i> Schnelle Reaktion auf Maschinenstilllegungen</li>
-                    <li><i class="fa-solid fa-check-circle"></i> Aufrüstung veralteter elektrischer Sicherheitsschaltungen</li>
-                    <li><i class="fa-solid fa-check-circle"></i> Vollständige Elektro- & Sicherheitsdokumentation</li>
+                    Sicherheitskonformität streng. Ein Maschinenstillstand kann Ihre gesamte Produktionslinie stoppen.
+                </p>
+                <p style="margin-top: 1rem;">Mit einem fundierten Hintergrund in der Elektrotechnik greifen wir ein, um
+                    diese komplexen Situationen zu lösen. Wir erstellen robuste Sicherheitskonzepte und liefern alle
+                    erforderlichen Dokumentationen.</p>
+                <ul class="intro-list" style="margin-top: 1.5rem;">
+                    <li><i class="fa-solid fa-check-circle"></i> BG-Compliance & Beratung</li>
+                    <li><i class="fa-solid fa-check-circle"></i> Schnelle Reaktion auf Stilllegungen</li>
                 </ul>
-
-                <a href="about.html" class="btn btn-primary">Erfahren Sie mehr über uns</a>
+                <a href="about.html" class="btn btn-outline"
+                    style="color: white; border-color: white; width: fit-content; margin-top: 1rem;">Erfahren Sie mehr
+                    über uns</a>
             </div>
-            <div class="intro-image reveal">
-                <!-- Using a placeholder pattern or generated image -->
+
+            <!-- Features -->
+            <div class="bento-item bento-feature">
+                <div class="feature-icon"><i class="fa-solid fa-triangle-exclamation"></i></div>
+                <div class="feature-content" style="margin-top: 1.5rem;">
+                    <h3>Unfallreaktion</h3>
+                    <p>Schnelle Sicherheitsuntersuchungen nach Arbeitsunfällen.</p>
+                </div>
+            </div>
+
+            <div class="bento-item bento-feature">
+                <div class="feature-icon"><i class="fa-solid fa-file-contract"></i></div>
+                <div class="feature-content" style="margin-top: 1.5rem;">
+                    <h3>Sicherheitskonzepte</h3>
+                    <p>Umfassende elektrische Sicherheitsstrategien.</p>
+                </div>
+            </div>
+
+            <div class="bento-item bento-feature">
+                <div class="feature-icon"><i class="fa-solid fa-wrench"></i></div>
+                <div class="feature-content" style="margin-top: 1.5rem;">
+                    <h3>Präventive Prüfungen</h3>
+                    <p>Bewertung bestehender Produktionssysteme vor Unfällen.</p>
+                </div>
+            </div>
+
+            <div class="bento-item bento-feature">
+                <div class="feature-icon"><i class="fa-solid fa-scale-balanced"></i></div>
+                <div class="feature-content" style="margin-top: 1.5rem;">
+                    <h3>Normen & Compliance</h3>
+                    <p>Gewährleistung der Einhaltung aller EU-Maschinenrichtlinien.</p>
+                </div>
+            </div>
+
+            <!-- Wide Image Area -->
+            <div class="bento-item bento-wide bento-image" style="min-height: 250px;">
                 <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
                     alt="Electrical Engineer inspecting a machine">
-                <!-- Fallback to simple colored div if img blocked: <div style="width:100%; height:100%; background:#0F172A;"></div> -->
             </div>
+
         </div>
     </section>
 
@@ -132,7 +142,8 @@
                     </div>
                     <div class="service-details">
                         <h3>Maschinensicherheitsanalyse</h3>
-                        <p>Eingehende Hardware- und Systembewertungen zur Identifizierung von Risiken, nicht konformen Komponenten und
+                        <p>Eingehende Hardware- und Systembewertungen zur Identifizierung von Risiken, nicht konformen
+                            Komponenten und
                             Schwachstellen nach Vorfällen oder bei präventiven Audits.</p>
                         <a href="services.html#analysis" class="service-link">Details ansehen <i
                                 class="fa-solid fa-arrow-right"></i></a>
@@ -147,7 +158,8 @@
                     </div>
                     <div class="service-details">
                         <h3>Elektrische Sicherheitsplanung</h3>
-                        <p>Entwurf moderner, normkonformer Sicherheitsschaltungen, Not-Halt-Systeme und intelligenter Sicherheitssteuerungen
+                        <p>Entwurf moderner, normkonformer Sicherheitsschaltungen, Not-Halt-Systeme und intelligenter
+                            Sicherheitssteuerungen
                             für automatisierte Maschinen.</p>
                         <a href="services.html#planning" class="service-link">Details ansehen <i
                                 class="fa-solid fa-arrow-right"></i></a>
@@ -162,7 +174,8 @@
                     </div>
                     <div class="service-details">
                         <h3>Technische Dokumentation</h3>
-                        <p>Wir erstellen professionelle Stromlaufpläne, Bedienungsanleitungen und strukturierte Sicherheitspläne,
+                        <p>Wir erstellen professionelle Stromlaufpläne, Bedienungsanleitungen und strukturierte
+                            Sicherheitspläne,
                             die für die gesetzliche BG-Konformität erforderlich sind.</p>
                         <a href="services.html#documentation" class="service-link">Details ansehen <i
                                 class="fa-solid fa-arrow-right"></i></a>
@@ -177,7 +190,8 @@
                     </div>
                     <div class="service-details">
                         <h3>Unfallverhütung</h3>
-                        <p>Proaktive Beratung zur Vermeidung von Gefahren, Aufrüstung alternder Anlagen und Gewährleistung eines sicheren
+                        <p>Proaktive Beratung zur Vermeidung von Gefahren, Aufrüstung alternder Anlagen und
+                            Gewährleistung eines sicheren
                             Maschinenbetriebs für Ihre gesamte Belegschaft.</p>
                         <a href="services.html#prevention" class="service-link">Details ansehen <i
                                 class="fa-solid fa-arrow-right"></i></a>
@@ -192,7 +206,8 @@
         <div class="container reveal">
             <div class="text-center">
                 <h2 class="section-title">Vertrauen bei Industriepartnern</h2>
-                <p class="section-subtitle">Wir arbeiten eng mit Produktionsstätten, Maschinenbauern und Industriebetreibern
+                <p class="section-subtitle">Wir arbeiten eng mit Produktionsstätten, Maschinenbauern und
+                    Industriebetreibern
                     zusammen, um kompromisslose Sicherheitsstandards aufrechtzuerhalten.</p>
             </div>
 
@@ -225,7 +240,8 @@
     <section class="cta-section">
         <div class="container cta-content reveal">
             <h2>Wurde Ihre Maschine stillgelegt?</h2>
-            <p>Jede Minute Stillstand kostet Sie Geld. Kontaktieren Sie uns umgehend für eine Notfallanalyse und die schnelle
+            <p>Jede Minute Stillstand kostet Sie Geld. Kontaktieren Sie uns umgehend für eine Notfallanalyse und die
+                schnelle
                 Wiederherstellung der Konformität Ihrer Maschine nach einem Unfall.</p>
             <div class="cta-buttons">
                 <a href="contact.html" class="btn btn-primary">Sofortige Unterstützung anfordern</a>
@@ -244,7 +260,8 @@
                         <i class="fa-solid fa-shield-halved"></i>
                         <span>Safety<strong>Eng</strong></span>
                     </a>
-                    <p>Spezialisten für elektrische Sicherheitstechnik. Wir helfen bei der Wiederherstellung der Compliance und erstellen umfassende
+                    <p>Spezialisten für elektrische Sicherheitstechnik. Wir helfen bei der Wiederherstellung der
+                        Compliance und erstellen umfassende
                         Sicherheitskonzepte für Industriemaschinen.</p>
                     <div class="social-links">
                         <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
@@ -291,7 +308,8 @@
             </div>
 
             <div class="footer-bottom">
-                <p>&copy; 2026 SafetyEng. Alle Rechte vorbehalten. | Spezialisiert auf elektrische Maschinensicherheit</p>
+                <p>&copy; 2026 SafetyEng. Alle Rechte vorbehalten. | Spezialisiert auf elektrische Maschinensicherheit
+                </p>
             </div>
         </div>
     </footer>
